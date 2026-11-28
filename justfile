@@ -49,6 +49,10 @@ fallow: install
 fallow-check: install
     vp run fallow:ci
 
+# Render the link preview image public/og.jpg from the game's board, with its fonts from tests/fixtures/fonts
+og-image: install
+    vp exec vpx ./scripts/og-image.tsx
+
 # Upload dist/ to the production Cloudflare Pages deployment
 deploy: build
     vp run deploy
