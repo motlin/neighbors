@@ -197,8 +197,8 @@ importers:
         specifier: ^10.6.7
         version: 10.6.7(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(storybook@10.6.8(@types/react@19.3.0)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.6)(@vitest/ui@5.1.1)(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(playwright@1.65.1)(typescript@7.0.2)))
       '@storybook/addon-onboarding':
-        specifier: ^10.6.7
-        version: 10.6.7(storybook@10.6.8(@types/react@19.3.0)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.6)(@vitest/ui@5.1.1)(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(playwright@1.65.1)(typescript@7.0.2)))
+        specifier: ^10.6.8
+        version: 10.6.8(storybook@10.6.8(@types/react@19.3.0)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.6)(@vitest/ui@5.1.1)(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(playwright@1.65.1)(typescript@7.0.2)))
       '@storybook/addon-vitest':
         specifier: ^10.6.7
         version: 10.6.7(@vitest/browser@4.1.11(@voidzero-dev/vite-plus-core@0.3.3(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))(vitest@5.1.1))(react@19.3.1)(storybook@10.6.8(@types/react@19.3.0)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.6)(@vitest/ui@5.1.1)(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(playwright@1.65.1)(typescript@7.0.2)))(vitest@5.1.1)
@@ -1785,10 +1785,10 @@ packages:
       '@types/react':
         optional: true
 
-  '@storybook/addon-onboarding@10.6.7':
-    resolution: {integrity: sha512-zNB2Ww6YjWV+JnG3jQjp4GE7+8680TlUMl+MPb2vKri36O/xPyD/8J2dZefkrbbN1wGvFqpWDWPDVM1sZhBXjA==}
+  '@storybook/addon-onboarding@10.6.8':
+    resolution: {integrity: sha512-lol6vUa+BuMpUYKSu8WxgblWe5yVq0VfKWqnQBbmKc9RKWd4a4SZ645mjCJgE0RdK2nww3y3ZKJzrYNKnjOB1Q==}
     peerDependencies:
-      storybook: ^10.6.7
+      storybook: ^10.6.8
 
   '@storybook/addon-vitest@10.6.7':
     resolution: {integrity: sha512-8Pc71Al635pMfYK9mBfzBd87ta1yD7tgyn0IGPtK6HGdRM0IBrMzVW716Z0i4dfedMPma5z77sIzlr+7z4gBMA==}
@@ -6618,7 +6618,7 @@ snapshots:
     transitivePeerDependencies:
       - '@types/react-dom'
 
-  '@storybook/addon-onboarding@10.6.7(storybook@10.6.8(@types/react@19.3.0)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.6)(@vitest/ui@5.1.1)(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(playwright@1.65.1)(typescript@7.0.2)))':
+  '@storybook/addon-onboarding@10.6.8(storybook@10.6.8(@types/react@19.3.0)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.6)(@vitest/ui@5.1.1)(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(playwright@1.65.1)(typescript@7.0.2)))':
     dependencies:
       storybook: 10.6.8(@types/react@19.3.0)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.6)(@vitest/ui@5.1.1)(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(playwright@1.65.1)(typescript@7.0.2))
 
@@ -7175,7 +7175,7 @@ snapshots:
       sirv: 3.0.2
       tinyrainbow: 3.2.0
       vitest: 5.1.1(@types/node@26.6.6)(@vitest/browser-preview@5.1.1)(@vitest/ui@5.1.1)(@voidzero-dev/vite-plus-core@0.3.3(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))(jsdom@31.0.1)
-      ws: 8.22.0
+      ws: 8.23.0
     transitivePeerDependencies:
       - bufferutil
       - msw
