@@ -191,8 +191,8 @@ importers:
         specifier: ^5.6.1
         version: 5.6.1(storybook@10.6.10(@types/react@19.3.3)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(playwright@1.65.2)(typescript@7.0.2)))
       '@storybook/addon-a11y':
-        specifier: ^10.6.9
-        version: 10.6.9(storybook@10.6.10(@types/react@19.3.3)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(playwright@1.65.2)(typescript@7.0.2)))
+        specifier: ^10.6.10
+        version: 10.6.10(storybook@10.6.10(@types/react@19.3.3)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(playwright@1.65.2)(typescript@7.0.2)))
       '@storybook/addon-docs':
         specifier: ^10.6.10
         version: 10.6.10(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(storybook@10.6.10(@types/react@19.3.3)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(playwright@1.65.2)(typescript@7.0.2)))
@@ -1771,10 +1771,10 @@ packages:
   '@speed-highlight/core@1.2.24':
     resolution: {integrity: sha512-qeW2e1l78afw8VhRPfPQ1Gjj+KU5XFQ/OFV5ti6eTa9bruO7mJyZtA4vw0ofqmA3tKCkROE9xLk3VZoeRc98nw==}
 
-  '@storybook/addon-a11y@10.6.9':
-    resolution: {integrity: sha512-z+nQJ0yCIRovchelyzE5I1ReujJ0FdTcA3eMyzB7zM+zZbUc3OO6NqDMdyYNhybocNbhVH5+wa2Jd470HeOnvQ==}
+  '@storybook/addon-a11y@10.6.10':
+    resolution: {integrity: sha512-7K1Mzq7R5eVjfzq2CHR0Qp4u36Z4aHnfTFAmjP8EAnIIMTesqTVXWgioynIpMCxhZGamYBDcrM0UUHK0D1d9tQ==}
     peerDependencies:
-      storybook: ^10.6.9
+      storybook: ^10.6.10
 
   '@storybook/addon-docs@10.6.10':
     resolution: {integrity: sha512-gz4RJ4Db2JL4QuaeEeFSCtOUOKSdwXYcDqZstdBpOhaTf2QA2F1D6K0dLhfhsRhANkqyLXEQY8FF16AW/F26Jg==}
@@ -6615,7 +6615,7 @@ snapshots:
 
   '@speed-highlight/core@1.2.24': {}
 
-  '@storybook/addon-a11y@10.6.9(storybook@10.6.10(@types/react@19.3.3)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(playwright@1.65.2)(typescript@7.0.2)))':
+  '@storybook/addon-a11y@10.6.10(storybook@10.6.10(@types/react@19.3.3)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(playwright@1.65.2)(typescript@7.0.2)))':
     dependencies:
       '@storybook/global': 5.0.0
       axe-core: 4.13.0
